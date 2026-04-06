@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Overwatch",
+    "genero": "Shooter",
+    "plataforma": "PC",
+    "anio": 2016
+  },
+  {
+    "id": 2,
+    "nombre": "Apex Legends",
+    "genero": "Battle Royale",
+    "plataforma": "PC",
+    "anio": 2019
+  },
+  {
+    "id": 3,
+    "nombre": "Fortnite",
+    "genero": "Battle Royale",
+    "plataforma": "Multiplataforma",
+    "anio": 2017
+  },
+  {
+    "id": 4,
+    "nombre": "Stray",
+    "genero": "Aventura",
+    "plataforma": "PC",
+    "anio": 2022
+  },
+  {
+    "id": 5,
+    "nombre": "The Last of Us",
+    "genero": "Accion",
+    "plataforma": "PS5",
+    "anio": 2020
+  }
+]
